@@ -18,6 +18,8 @@ Practical tactics for designing and building frontend interfaces. This is about 
 
 ## Start with the creative vision
 
+A page whose job is to explain something is written first in plain Markdown and tested cold: a reader or subagent given only the draft must answer the questions the page exists to answer before any layout starts. Dashboard rules such as "no prose" and word caps do not apply to it. Full steps: the `apply-html` skill in the factory-brand plugin, when it is installed.
+
 Before touching code, understand what you're trying to achieve emotionally and aesthetically.
 
 ### Tone
