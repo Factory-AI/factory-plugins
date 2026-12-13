@@ -13,7 +13,7 @@
         "source": "git-subdir",
         "url": "https://github.com/rohitg00/agentmemory.git",
         "path": "plugin",
-        "sha": "a466ad84def4b8831fdfed9c3f69ffd2fd6f8459"
+        "sha": "d82d75da76a93c84a9be7044c8b8a4b18aa5168a"
       },
       "category": "productivity",
       "homepage": "https://github.com/rohitg00/agentmemory"
