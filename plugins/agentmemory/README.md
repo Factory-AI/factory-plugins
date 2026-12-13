@@ -1,13 +1,13 @@
 # AgentMemory
 
-AgentMemory saves useful project context and retrieves it in later coding sessions. The plugin includes 17 skills, lifecycle hooks, and MCP tools for saving, searching, and managing memory.
+AgentMemory saves useful project context and retrieves it in later coding sessions. The plugin includes 18 skills, lifecycle hooks, and MCP tools for saving, searching, and managing memory.
 
 ## Setup
 
 Requires Node.js 20 or newer, npm, Git, and a running AgentMemory server. Start the server in a separate terminal:
 
 ```bash
-npx -y @agentmemory/agentmemory@0.9.35
+npx -y @agentmemory/agentmemory@0.9.36
 ```
 
 Then install the plugin:
@@ -23,7 +23,7 @@ The default server address is `http://localhost:3111`. Set `AGENTMEMORY_URL` bef
 
 ## What is installed
 
-This catalog references the published AgentMemory 0.9.35 plugin at a fixed Git commit. Droid loads its skills, hooks, and MCP configuration through Claude Code plugin compatibility. The prebuilt scripts are included upstream, so installation requires no build step.
+This catalog references the AgentMemory 0.9.36 plugin at a fixed Git commit. Droid loads its skills, hooks, and MCP configuration through Claude Code plugin compatibility. The prebuilt scripts are included upstream, so installation requires no build step.
 
 The plugin does not start the memory server. With the server running, the MCP bridge exposes the complete tool set. If the server is unavailable, memory tool calls report that failure; this bridge does not use a fallback store.
 
