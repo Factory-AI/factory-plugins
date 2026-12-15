@@ -92,10 +92,6 @@ Skills for continuous learning and improvement.
 - `frontend-design` - Build web apps, websites, HTML pages with good design
 - `browser-navigation` - Browser automation with agent-browser
 
-### autoresearch
-
-Autonomous experiment loop for optimization research. Try an idea, measure it, keep what works, discard what doesn't, repeat. Works standalone or as a mission worker.
-
 ## Contributing
 
 We don't accept pull requests or plugin submissions from outside Factory.
