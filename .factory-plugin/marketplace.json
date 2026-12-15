@@ -31,12 +31,6 @@
       "category": "automation"
     },
     {
-      "name": "autoresearch",
-      "description": "Autonomous experiment loop for optimization research. Try an idea, measure it, keep what works, discard what doesn't, repeat. Works standalone or as a mission worker.",
-      "source": "./plugins/autoresearch",
-      "category": "research"
-    },
-    {
       "name": "typescript",
       "description": "Opinionated TypeScript and React patterns: ban `as` assertions, replace useEffect with derived state, and fix knip unused exports",
       "source": "./plugins/typescript",
