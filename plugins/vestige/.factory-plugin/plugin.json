@@ -1,0 +1,11 @@
+{
+  "name": "vestige",
+  "version": "7.2.2",
+  "description": "Deterministic nervous system for AI coding agents written in Rust.",
+  "author": {
+    "name": "Sam Valladares",
+    "url": "https://github.com/samvallad33"
+  },
+  "homepage": "https://github.com/samvallad33/vestige",
+  "license": "AGPL-3.0-only"
+}

@@ -47,6 +47,12 @@
       "description": "Pull request lifecycle skills: create PRs with consistent conventions and follow up on them until merge-ready",
       "source": "./plugins/code-review",
       "category": "productivity"
+    },
+    {
+      "name": "vestige",
+      "description": "Local Rust control plane for deterministic pre-execution guardrails, signed Strata causal logs, and offline Ed25519 DSSE PR proofs.",
+      "source": "./plugins/vestige",
+      "category": "security"
     }
   ]
 }
