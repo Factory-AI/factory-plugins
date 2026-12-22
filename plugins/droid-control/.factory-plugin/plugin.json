@@ -1,5 +1,13 @@
 {
   "name": "droid-control",
-  "description": "Terminal, browser, and native desktop automation for testing, demos, QA, and computer-use tasks",
-  "version": "1.2.0"
+  "displayName": "Droid control",
+  "description": "Drive terminals, browsers and desktop apps",
+  "version": "1.2.0",
+  "category": "Productivity",
+  "icon": "assets/icon.png",
+  "defaultPrompt": [
+    "Open the app, click through sign-up, and tell me what breaks",
+    "Record a short demo of the feature on this branch",
+    "Run our CLI in a real terminal and check that the output looks right"
+  ]
 }

@@ -1,8 +1,16 @@
 {
   "name": "droid-evolved",
-  "description": "Skills for continuous learning and improvement: session navigation, human writing, skill creation, visual design, and browser automation",
+  "displayName": "Droid evolved",
+  "description": "Design, write and present better, and teach Droid skills",
   "author": {
     "name": "Factory",
     "email": "support@factory.ai"
-  }
+  },
+  "category": "Productivity",
+  "icon": "assets/icon.png",
+  "defaultPrompt": [
+    "Build a landing page for this project",
+    "Rewrite this README so it sounds like a person wrote it",
+    "Turn what we just did into a skill I can use again"
+  ]
 }
