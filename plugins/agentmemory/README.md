@@ -4,13 +4,13 @@ AgentMemory saves useful project context and retrieves it in later coding sessio
 
 ## Setup
 
-Requires Node.js 20 or newer, npm, Git, and a running AgentMemory server. Start the server in a separate terminal:
+Use a current Droid CLI with `git-subdir` support, Node.js 20 or newer, npm and Git. Start the server in a separate terminal and leave it running.
 
 ```bash
-npx -y @agentmemory/agentmemory@0.9.36
+npx -y @agentmemory/agentmemory@0.9.40
 ```
 
-Then install the plugin:
+Install the plugin in a second terminal.
 
 ```bash
 droid plugin marketplace add https://github.com/Factory-AI/factory-plugins
@@ -23,9 +23,9 @@ The default server address is `http://localhost:3111`. Set `AGENTMEMORY_URL` bef
 
 ## What is installed
 
-This catalog references the AgentMemory 0.9.36 plugin at a fixed Git commit. Droid loads its skills, hooks, and MCP configuration through Claude Code plugin compatibility. The prebuilt scripts are included upstream, so installation requires no build step.
+This catalog pins the [AgentMemory 0.9.40 plugin](https://github.com/rohitg00/agentmemory/tree/43a6748da1d8237b271fe6263e18e6311bc77198/plugin). Droid loads its skills, hooks and MCP configuration through Claude Code plugin compatibility. The plugin includes a prebuilt Node.js bridge.
 
-The plugin does not start the memory server. With the server running, the MCP bridge exposes the complete tool set. If the server is unavailable, memory tool calls report that failure; this bridge does not use a fallback store.
+The bridge lists the tools enabled on your server. If the server is unavailable, tool calls report the failure without writing to a separate store.
 
 ## Data and support
 
