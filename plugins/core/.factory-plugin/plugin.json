@@ -1,8 +1,11 @@
 {
   "name": "core",
-  "description": "Core Skills for essential functionalities and integrations",
+  "displayName": "Core",
+  "description": "Output styles that change how Droid writes to you",
   "author": {
     "name": "Factory",
     "email": "support@factory.ai"
-  }
+  },
+  "category": "Productivity",
+  "icon": "assets/icon.png"
 }

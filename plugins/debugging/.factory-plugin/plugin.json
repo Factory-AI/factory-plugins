@@ -1,8 +1,16 @@
 {
   "name": "debugging",
-  "description": "Inspect runtime behavior: HTTP interception, traffic capture, and wire-level debugging for CLIs and services",
+  "displayName": "Debugging",
+  "description": "See the real HTTP traffic of any service or script",
   "author": {
     "name": "Factory",
     "email": "support@factory.ai"
-  }
+  },
+  "category": "Operations",
+  "icon": "assets/icon.png",
+  "defaultPrompt": [
+    "Capture the HTTP requests this command makes and tell me which one fails",
+    "Show me exactly what we send to the API when I sign in",
+    "Show me the LLM API calls this script makes"
+  ]
 }

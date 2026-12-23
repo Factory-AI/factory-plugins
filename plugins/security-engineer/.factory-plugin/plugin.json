@@ -1,8 +1,16 @@
 {
   "name": "security-engineer",
-  "description": "Security review, threat modeling, vulnerability validation, and patch generation skills",
+  "displayName": "Security engineer",
+  "description": "Find security holes and prove which ones are real",
   "author": {
     "name": "Factory",
     "email": "support@factory.ai"
-  }
+  },
+  "category": "Security",
+  "icon": "assets/icon.png",
+  "defaultPrompt": [
+    "Check this branch for security problems before I open a pull request",
+    "Write a threat model for this repo and list the three biggest risks",
+    "Check whether these findings can really be exploited, and drop the false alarms"
+  ]
 }

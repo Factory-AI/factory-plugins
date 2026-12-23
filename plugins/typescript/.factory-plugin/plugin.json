@@ -1,8 +1,16 @@
 {
   "name": "typescript",
-  "description": "Opinionated TypeScript and React patterns: ban `as` assertions, replace useEffect with derived state, and fix knip unused exports",
+  "displayName": "TypeScript",
+  "description": "Stricter types, fewer effects, no dead exports",
   "author": {
     "name": "Factory",
     "email": "support@factory.ai"
-  }
+  },
+  "category": "Quality",
+  "icon": "assets/icon.png",
+  "defaultPrompt": [
+    "Replace the type casts in this package with types the compiler can check",
+    "Find the useEffects we don't need and remove them",
+    "Remove the exports nothing uses"
+  ]
 }

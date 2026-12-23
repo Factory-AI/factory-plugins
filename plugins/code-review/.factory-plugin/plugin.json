@@ -1,8 +1,16 @@
 {
   "name": "code-review",
-  "description": "Pull request lifecycle skills: create PRs with consistent conventions and follow up on them until merge-ready",
+  "displayName": "Code review",
+  "description": "Open pull requests and get them ready to merge",
   "author": {
     "name": "Factory",
     "email": "support@factory.ai"
-  }
+  },
+  "category": "Coding",
+  "icon": "assets/icon.png",
+  "defaultPrompt": [
+    "Open a pull request for this branch with a clear title and description",
+    "Address the review comments on my open pull request and push the fixes",
+    "Find out why CI is failing on this pull request and fix it"
+  ]
 }
