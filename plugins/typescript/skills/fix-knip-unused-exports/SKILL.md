@@ -5,6 +5,9 @@ description: |
   (extract to new file), dead barrel re-exports (remove from index.ts), and internally-only-used
   exports (un-export).
   Use when `npm run knip` reports unused exports.
+metadata:
+  display-name: Remove unused exports
+  short-description: Fix what Knip reports as exported but never used
 ---
 
 # Fix Knip Unused Exports

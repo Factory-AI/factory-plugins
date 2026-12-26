@@ -1,6 +1,9 @@
 ---
 name: ban-type-assertions
 description: Ban `as` type assertions in a package via the `@typescript-eslint/consistent-type-assertions` lint rule, replacing them with compiler-verified type-safe alternatives. Use when enabling the assertion ban in a new package or fixing violations in an existing one.
+metadata:
+  display-name: Remove type assertions
+  short-description: Swap type casts for types TypeScript can check
 ---
 
 # Ban Type Assertions

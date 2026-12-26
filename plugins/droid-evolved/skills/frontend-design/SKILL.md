@@ -10,6 +10,9 @@ description: |
   - User mentions UI, design, styling, or making something look better
   This applies to ANY frontend work, not just "design" tasks. Even simple
   apps benefit from basic design principles.
+metadata:
+  display-name: Frontend design
+  short-description: Build web pages and apps that look good
 ---
 
 # Frontend design

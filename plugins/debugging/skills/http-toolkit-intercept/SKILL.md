@@ -1,6 +1,9 @@
 ---
 name: http-toolkit-intercept
 description: Intercept and debug HTTP traffic from any CLI, service, or script using HTTP Toolkit. Use when you need to inspect LLM API calls, backend requests, auth flows, or debug network-level issues across any language or runtime.
+metadata:
+  display-name: Inspect network traffic
+  short-description: See exactly what a program sends and gets back
 ---
 
 # HTTP Toolkit Intercept

@@ -3,6 +3,9 @@ name: commit-security-scan
 description: Analyze code changes for security vulnerabilities using LLM reasoning and threat model patterns. Use for PR reviews, pre-commit checks, or branch comparisons.
 version: 1.0.0
 tags: [security, scanning, vulnerability-detection, ci-cd]
+metadata:
+  display-name: Security scan
+  short-description: Check a change for security holes before it merges
 ---
 
 # Commit Security Scan
