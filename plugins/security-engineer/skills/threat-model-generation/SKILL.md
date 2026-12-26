@@ -3,6 +3,9 @@ name: threat-model-generation
 description: Generate a STRIDE-based security threat model for a repository. Use when setting up security monitoring, after architecture changes, or for security audits.
 version: 1.0.0
 tags: [security, threat-model, stride]
+metadata:
+  display-name: Threat model
+  short-description: Map the ways someone could attack your code
 ---
 
 # Threat Model Generation

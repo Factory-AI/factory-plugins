@@ -5,6 +5,9 @@ description: >-
   ACTIVATE when writing React components, refactoring existing useEffect calls,
   reviewing PRs with useEffect, or when an agent adds useEffect "just in case."
   Provides the five replacement patterns and the useMountEffect escape hatch.
+metadata:
+  display-name: React without useEffect
+  short-description: Replace effects with simpler React patterns
 ---
 
 # No useEffect

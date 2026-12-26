@@ -3,6 +3,9 @@ name: security-review
 description: Scan code changes for security vulnerabilities using STRIDE threat modeling, validate findings for exploitability, and output structured results for downstream patch generation. Supports PR review, scheduled scans, and full repository audits.
 version: 1.0.0
 tags: [security, vulnerability, STRIDE, CVE, audit, review]
+metadata:
+  display-name: Security review
+  short-description: Find security holes and confirm the real ones
 ---
 
 # Security Review

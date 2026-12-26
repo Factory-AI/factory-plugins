@@ -14,6 +14,9 @@ description: |
   - Record browser sessions as video
   This skill uses agent-browser for comprehensive browser automation.
   RECOMMENDATION: Disable Chrome DevTools or Playwright MCP when using this skill to save context.
+metadata:
+  display-name: Browser testing
+  short-description: Test pages, fill forms and record the browser
 ---
 
 # Browser Automation with agent-browser

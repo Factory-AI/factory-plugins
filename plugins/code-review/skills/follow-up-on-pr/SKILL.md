@@ -1,6 +1,9 @@
 ---
 name: follow-up-on-pr
 description: Follow up on an existing PR by rebasing on the base branch, addressing reviewer comments, fixing CI issues, and pushing updates. Use when the user provides a PR URL or number and wants to get it ready for merge.
+metadata:
+  display-name: Follow up on a pull request
+  short-description: Rebase, answer reviewers and fix failing checks
 ---
 
 # Follow Up on PR

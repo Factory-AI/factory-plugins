@@ -1,6 +1,9 @@
 ---
 name: droid-control
 description: Control terminal TUIs, browsers, and native desktop apps for testing, demos, QA, and computer-use tasks. Use when you need to operate an app, automate a CLI, record a demo, or capture proof.
+metadata:
+  display-name: Droid control
+  short-description: Drive terminals, browsers and desktop apps
 ---
 
 # Droid Control

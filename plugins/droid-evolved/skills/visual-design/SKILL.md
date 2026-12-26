@@ -7,6 +7,9 @@ description: |
     architecture diagrams, patterns, textures, photo edits, restorations
   - User needs a presentation or slide deck
   Covers nanobanana CLI for image generation and Slidev for presentations.
+metadata:
+  display-name: Images and slides
+  short-description: Make logos, icons, diagrams and slide decks
 ---
 
 # Visual design

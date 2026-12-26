@@ -8,6 +8,9 @@ description: |
   - Analyze sessions to identify patterns worth codifying
   - Understand best practices for agentic skill design
   This is a meta-skill for self-improvement and continuous learning.
+metadata:
+  display-name: Create a skill
+  short-description: Turn something that worked into a reusable skill
 ---
 
 # Skill creation
